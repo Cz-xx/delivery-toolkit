@@ -1,0 +1,11 @@
+Excel 交付说明 / Excel Delivery Note
+========================================
+交付日期 / Date: 2026-12-25
+源文件 / Source: sample.xlsx
+清洗后文件 / Cleaned: sample-cleaned.xlsx
+行数 / Rows: 输入 7 -> 输出 4（去空行 1，去重复 2，文本已去首尾空格）
+列 / Columns: 产品, 数量, 单价
+数值汇总 / Numeric summary:
+  - 数量: n=3 sum=18 avg=6.0 min=3 max=10
+  - 单价: n=3 sum=52.3 avg=17.4333 min=9.9 max=29.9
+明细见 summary.csv 与 report.json。/ See summary.csv and report.json.

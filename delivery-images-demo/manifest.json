@@ -1,0 +1,50 @@
+{
+  "type": "images",
+  "count": 3,
+  "max_width": 1600,
+  "quality": 85,
+  "items": [
+    {
+      "source": "photo 1.jpg",
+      "file": "images/delivery-001.jpg",
+      "original_size": [
+        2400,
+        1600
+      ],
+      "delivered_size": [
+        1600,
+        1067
+      ],
+      "bytes": 10561,
+      "sha256": "a08868974186b5cce2707b1b30c96e8bf09dcce165cb6f0302f5ca844f8e970c"
+    },
+    {
+      "source": "photo 2.jpg",
+      "file": "images/delivery-002.jpg",
+      "original_size": [
+        2400,
+        1600
+      ],
+      "delivered_size": [
+        1600,
+        1067
+      ],
+      "bytes": 10564,
+      "sha256": "4dd7dfaa634a1264d6036a54638bcddc2d4f5691596ed63d4eb0c4b999221cff"
+    },
+    {
+      "source": "photo 3.jpg",
+      "file": "images/delivery-003.jpg",
+      "original_size": [
+        2400,
+        1600
+      ],
+      "delivered_size": [
+        1600,
+        1067
+      ],
+      "bytes": 10588,
+      "sha256": "51fafe531135a24b9492752a1671fd870c65ab412a167d2d0ff6d130051642db"
+    }
+  ]
+}

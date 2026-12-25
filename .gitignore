@@ -1,0 +1,7 @@
+__pycache__/
+delivery-*/
+*.zip
+*.pyc
+.DS_Store
+examples/sample-images/
+examples/sample.xlsx

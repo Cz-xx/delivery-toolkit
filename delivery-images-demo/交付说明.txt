@@ -1,0 +1,7 @@
+图片交付说明 / Image Delivery Note
+========================================
+交付日期 / Date: 2026-12-25
+图片数量 / Count: 3（images/ 文件夹，已按顺序改名）
+处理 / Processing: 最长边宽不超过 1600px，JPEG 质量 85，已校正方向
+清单 / Manifest: manifest.json（含尺寸与 SHA-256）
+如需原图或不同尺寸，请回复说明。/ Reply if you need originals or other sizes.
